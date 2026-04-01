@@ -1,47 +1,45 @@
-# 💰 Finance Dashboard
+# Finance Dashboard
 
-A clean and interactive **Finance Dashboard** built using React. This project demonstrates dynamic data handling, role-based UI, and basic financial analytics in a single-page application.
+A web-based Finance Dashboard built using React. This project demonstrates dynamic data handling, role-based UI, and basic financial analytics in a single-page application.
 
 ---
 
-## 🚀 Features
+## Features
 
-### 📊 Dashboard Overview
+### Dashboard Overview
 
-* Displays **Total Balance, Income, and Expenses**
+* Displays total balance, income, and expenses
 * Values are calculated dynamically from transaction data
 
-### 📈 Data Visualization
+### Data Visualization
 
-* **Line Chart** → Shows transaction trends over time
-* **Pie Chart** → Shows expense distribution by category
+* Line chart showing transaction trends over time
+* Pie chart showing expense distribution by category
 
-### 📋 Transactions
+### Transactions
 
-* View transaction details:
-
-  * Date, Amount, Category, Type
-* Search and filter transactions
+* View transaction details (date, amount, category, type)
+* Search and filter functionality
 * Sorted by latest entries
 
-### 🔐 Role-Based UI
+### Role-Based UI
 
-* **Viewer** → Read-only access
-* **Admin** → Can add transactions
+* Viewer: read-only access
+* Admin: can add transactions
 
-### 📅 Smart Date Handling
+### Date Handling
 
-* Displays transactions **up to the current date**
-* Automatically includes new data as time progresses
+* Displays transactions up to the current date
+* Automatically updates as new dates are reached
 
-### 📌 Insights
+### Insights
 
 * Highest spending category
 * Monthly expense comparison
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * React (Vite)
 * Tailwind CSS
@@ -50,7 +48,7 @@ A clean and interactive **Finance Dashboard** built using React. This project de
 
 ---
 
-## ▶️ Run Locally
+## Running the Project
 
 ```bash
 npm install
@@ -59,7 +57,7 @@ npm run dev
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 src/
@@ -73,13 +71,13 @@ src/
 
 ---
 
-## 📌 Notes
+## Notes
 
-* Uses mock data (no backend integration)
-* Focused on frontend logic and UI behavior
+* Uses sample transaction data for demonstration
+* Focused on frontend logic and UI
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 Ruchitha C
