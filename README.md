@@ -1,60 +1,85 @@
-# Finance Dashboard
+# 💰 Finance Dashboard
 
-A minimal **frontend-only** Finance Dashboard built with **React** (JavaScript), **Vite**, **Tailwind CSS**, and **Recharts**. Data is static/mock — there is no backend or API.
+A clean and interactive **Finance Dashboard** built using React. This project demonstrates dynamic data handling, role-based UI, and basic financial analytics in a single-page application.
 
-## Project layout
+---
 
+## 🚀 Features
+
+### 📊 Dashboard Overview
+
+* Displays **Total Balance, Income, and Expenses**
+* Values are calculated dynamically from transaction data
+
+### 📈 Data Visualization
+
+* **Line Chart** → Shows transaction trends over time
+* **Pie Chart** → Shows expense distribution by category
+
+### 📋 Transactions
+
+* View transaction details:
+
+  * Date, Amount, Category, Type
+* Search and filter transactions
+* Sorted by latest entries
+
+### 🔐 Role-Based UI
+
+* **Viewer** → Read-only access
+* **Admin** → Can add transactions
+
+### 📅 Smart Date Handling
+
+* Displays transactions **up to the current date**
+* Automatically includes new data as time progresses
+
+### 📌 Insights
+
+* Highest spending category
+* Monthly expense comparison
+
+---
+
+## 🛠️ Tech Stack
+
+* React (Vite)
+* Tailwind CSS
+* Recharts
+* JavaScript (ES6)
+
+---
+
+## ▶️ Run Locally
+
+```bash
+npm install
+npm run dev
 ```
+
+---
+
+## 📂 Project Structure
+
+```text
 src/
-├── App.jsx
-├── main.jsx
-├── index.css
-├── components/
-│   ├── Dashboard.jsx
-│   ├── Cards.jsx
-│   ├── Charts.jsx
-│   ├── TransactionsTable.jsx
-│   ├── RoleToggle.jsx
-│   └── Insights.jsx
-└── data/
-    └── data.js
+ ├── components/
+ ├── context/
+ ├── utils/
+ ├── data/
+ ├── App.jsx
+ └── main.jsx
 ```
 
-## Prerequisites
+---
 
-- [Node.js](https://nodejs.org/) (LTS recommended) with npm
+## 📌 Notes
 
-## How to run
+* Uses mock data (no backend integration)
+* Focused on frontend logic and UI behavior
 
-1. Install dependencies:
+---
 
-   ```bash
-   npm install
-   ```
+## 👩‍💻 Author
 
-2. Start the dev server:
-
-   ```bash
-   npm run dev
-   ```
-
-3. Open the URL shown in the terminal (usually `http://localhost:5173`).
-
-## Build for production
-
-```bash
-npm run build
-```
-
-Preview the production build:
-
-```bash
-npm run preview
-```
-
-## Features (short)
-
-- **Viewer / Admin** role toggle; **Admin** can open **Add Transaction** (updates local state only).
-- Summary cards, Recharts line + pie charts, searchable/filterable transactions table, insights.
-
-Edit mock transactions in `src/data/data.js` to change the default dataset.
+Ruchitha C
