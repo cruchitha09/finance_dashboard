@@ -155,12 +155,11 @@ export default function Dashboard({ role: roleProp, onRoleChange }) {
     <div className="min-h-screen bg-slate-50">
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
         <header className="mb-8 border-b border-slate-200 pb-6">
-          <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+          <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl mb-4">
             Finance Dashboard
           </h1>
-          <p className="mt-2 text-slate-600">
-            Balances and charts include transactions through today ({todayKey}) — future-dated rows
-            appear automatically when their date arrives.
+          <p className="text-sm text-gray-600 mb-6">
+            Overview of balances, transactions, and spending based on available data.
           </p>
         </header>
 
