@@ -1,0 +1,8 @@
+/** Indian Rupee — grouping and ₹ symbol via Intl */
+export function formatInr(amount) {
+  return new Intl.NumberFormat('en-IN', {
+    style: 'currency',
+    currency: 'INR',
+    maximumFractionDigits: 0,
+  }).format(amount)
+}
